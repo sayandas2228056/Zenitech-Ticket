@@ -13,9 +13,8 @@ import {
 
 const Footer = () => {
   return (
-    <footer className="bg-[#111111] text-white px-6 md:px-10 py-16 text-sm font-light ">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10">
-
+    <footer className="bg-[#111111] text-white px-6 md:px-10 py-16 text-sm font-light">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10">
         {/* Logo + Description */}
         <div>
           <h1 className="text-4xl font-bold mb-4 tracking-wide whitespace-nowrap">
@@ -33,28 +32,14 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Quick Links */}
+        {/* Updated Quick Links */}
         <div>
           <h3 className="text-white font-semibold mb-4">Quick Links</h3>
           <ul className="space-y-2 text-gray-300">
-            <li><a href="/about" className="hover:text-orange-400">About Us</a></li>
-            <li><a href="/" className="hover:text-orange-400">Founder Profile</a></li>
-            <li><a href="/services" className="hover:text-orange-400">Services</a></li>
-            <li><a href="/partners" className="hover:text-orange-400">Partners</a></li>
-            <li><a href="/contact" className="hover:text-orange-400">Contact Us</a></li>
-          </ul>
-        </div>
-
-        {/* Services */}
-        <div>
-          <h3 className="text-white font-semibold mb-4">Services</h3>
-          <ul className="space-y-2 text-gray-300">
-            <li><a href="/services/cloud-computing" className="hover:text-orange-400">Cloud Computing</a></li>
-            <li><a href="/services/cybersecurity" className="hover:text-orange-400">Cyber Security</a></li>
-            <li><a href="/services/software-licensing" className="hover:text-orange-400">Software License</a></li>
-            <li><a href="/services/software-development" className="hover:text-orange-400">Software Development</a></li>
-            <li><a href="/services/it-services" className="hover:text-orange-400">IT Services</a></li>
-            <li><a href="/services/telecom-services" className="hover:text-orange-400">Telecom Services</a></li>
+            <li><a href="/dashboard" className="hover:text-orange-400">Dashboard</a></li>
+            <li><a href="/raise-token" className="hover:text-orange-400">Raise a Token</a></li>
+            <li><a href="/login" className="hover:text-orange-400">Sign In</a></li>
+            <li><a href="/signup" className="hover:text-orange-400">Create New Account</a></li>
           </ul>
         </div>
 
@@ -92,22 +77,21 @@ const Footer = () => {
 
       {/* Bottom Footer */}
       <div className="mt-10 border-t border-gray-700 pt-6 px-6 sm:px-12 text-gray-400 text-xs sm:text-sm">
-  <div className="flex flex-col sm:flex-row justify-between items-center">
-    <p className="mb-2 sm:mb-0 text-center sm:text-left">
-      © <span className="text-orange-400 font-semibold">Zenitech</span><span className="text-blue-400 font-semibold"> Solutions</span>, All rights reserved.
-    </p>
-    <p className="text-center sm:text-right">
-      Made by{' '}
-      <a
-        href="https://www.linkedin.com/in/sayan-das-b99810213/"
-        className="hover:text-orange-400"
-      >
-        <span className="text-orange-400 font-semibold">Sayan</span><span className="text-blue-400 font-semibold"> Das</span>
-      </a>
-    </p>
-  </div>
-</div>
-
+        <div className="flex flex-col sm:flex-row justify-between items-center">
+          <p className="mb-2 sm:mb-0 text-center sm:text-left">
+            © <span className="text-orange-400 font-semibold">Zenitech</span><span className="text-blue-400 font-semibold"> Solutions</span>, All rights reserved.
+          </p>
+          <p className="text-center sm:text-right">
+            Made by{' '}
+            <a
+              href="https://www.linkedin.com/in/sayan-das-b99810213/"
+              className="hover:text-orange-400"
+            >
+              <span className="text-orange-400 font-semibold">Sayan</span><span className="text-blue-400 font-semibold"> Das</span>
+            </a>
+          </p>
+        </div>
+      </div>
     </footer>
   );
 };

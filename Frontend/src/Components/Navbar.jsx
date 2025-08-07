@@ -167,8 +167,8 @@ const Navbar = () => {
         {/* Contact Us Button (Desktop) & Mobile Toggle */}
         <div className="flex items-center gap-2 min-w-[40px] md:min-w-[160px] justify-end">
           <a
-            href="/signin"
-            className="hidden md:inline-block apple-contact-btn px-6 py-2.5 text-white bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 rounded-full font-semibold text-sm transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
+            href="/login"
+            className="hidden md:inline-block apple-contact-btn px-6 py-2.5 text-white bg-gradient-to-r from-orange-600 to-orange-700 hover:from-orange-700 hover:to-orange-800 rounded-full font-semibold text-sm transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5"
           >
             Sign In
           </a>
@@ -190,7 +190,7 @@ const Navbar = () => {
                 <div key={item.name} className="border-b border-slate-100 last:border-b-0">
                   <button
                     onClick={() => toggleDropdown(item.name)}
-                    className="flex justify-between items-center w-full text-left py-4 font-semibold text-blue-900 hover:text-blue-600 transition-colors duration-200"
+                    className="flex justify-between items-center w-full text-left py-4 font-semibold text-orange-900 hover:text-orange-600 transition-colors duration-200"
                   >
                     <span>{item.name}</span>
                     <ChevronDown
@@ -224,7 +224,7 @@ const Navbar = () => {
                 <a
                   key={item.name}
                   href={item.link}
-                  className="block py-4 font-semibold text-blue-900 hover:text-blue-600 border-b border-slate-100 last:border-b-0 transition-colors duration-200"
+                  className="block py-4 font-semibold text-orange-900 hover:text-orange-600 border-b border-slate-100 last:border-b-0 transition-colors duration-200"
                   onClick={toggleMobileMenu}
                 >
                   {item.name}
@@ -233,11 +233,11 @@ const Navbar = () => {
             )}
             <div className="pt-4">
               <a
-                href="/contact"
-                className="block w-full text-center bg-gradient-to-r from-blue-600 to-blue-700 text-white px-6 py-3 rounded-xl font-semibold shadow-lg transform transition-all duration-200 hover:shadow-xl hover:-translate-y-0.5"
+                href="/login"
+                className="block w-full text-center bg-gradient-to-r from-orange-600 to-orange-700 text-white px-6 py-3 rounded-xl font-semibold shadow-lg transform transition-all duration-200 hover:shadow-xl hover:-translate-y-0.5"
                 onClick={toggleMobileMenu}
               >
-                Contact Us
+                Sign In
               </a>
             </div>
           </div>
@@ -264,7 +264,7 @@ const Navbar = () => {
           right: 50%;
           bottom: 4px;
           height: 2px;
-          background: linear-gradient(90deg, #2563eb 0%, #f97316 100%);
+          background: linear-gradient(90deg, #f97316 0%, #f97316 100%);
           border-radius: 2px;
           transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
